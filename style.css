@@ -1,5 +1,6 @@
 :root{
-    --background-color: yellow;
+    --background-color1: yellow;
+    --background-color2: pink;
 
 }
 html, body{
@@ -14,6 +15,8 @@ html, body{
     box-shadow: 0 8px 16px -8px gray;
     border-radius: 6px;
     position: relative;
+    margin: 25px;
+
 
 }
 
@@ -26,12 +29,19 @@ html, body{
     float: left;
     width: 150px;
     height: 100%;
-    background-color: var(--background-color);
+    background-color: var(--card-color);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: space-evenly;
 }
+/* .card .left-info:nth-child(1){
+    background-color: var(--background-color1);
+}
+.card .left-info:nth-child(2){
+    background-color: var(--background-color2);
+} */
+
 
 #user-level, #user-point {
     color: white;
@@ -73,6 +83,11 @@ html, body{
     /* align-self: baseline; */
     /* justify-content: flex-end; */
 /* } */
+
+.class-container{
+    display: flex;
+    justify-content: center;
+}
 
 .card .right-info .linkedin-link{
     position: absolute;
