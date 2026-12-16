@@ -16,6 +16,7 @@ html, body{
     border-radius: 6px;
     position: relative;
     margin: 25px;
+    justify-content: center;
 
 
 }
@@ -86,7 +87,7 @@ html, body{
 
 .class-container{
     display: flex;
-    justify-content: center;
+    justify-content: right;
 }
 
 .card .right-info .linkedin-link{
